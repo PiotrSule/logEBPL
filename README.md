@@ -19,7 +19,7 @@ Install the development version directly from GitHub using `remotes`:
 
 ```r
 install.packages("remotes")
-remotes::install_github("psulewski/LogEBPL")
+remotes::install_github("PiotrSule/LogEBPL")
 ```
 
 ## Quick Example
