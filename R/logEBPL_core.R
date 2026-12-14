@@ -236,7 +236,7 @@ mlogEBPL <- function(m = 1, sigma = 1, a = 1, b = 1) {
   
   list(regime = "Bimodal", lower_mode = x_mod1, anti_mode = m, upper_mode = x_mod2)
 }
-
+#' Ordinary Moments of the Log-EBPL Distribution (Theorem 4)
 #'
 #' Computes the \eqn{r}-th ordinary moment \eqn{E[X^r]} using exact existence criteria,
 #' closed-form incomplete beta expressions for \eqn{a = 1}, and quadrature for \eqn{a > 1}.
