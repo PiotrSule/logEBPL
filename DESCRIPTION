@@ -1,0 +1,15 @@
+Package: LogEBPL
+Type: Package
+Title: The Log-Exponentiated Bimodal Power Laplace Distribution
+Version: 0.1.0
+Authors@R: c(
+    person("Piotr", "Sulewski", email = "piotr.sulewski@upsl.edu.pl", role = c("aut", "cre"), comment = c(ORCID = "0000-0002-0788-6567")),
+    person("Damian", "Stoltmann", email = "damian.stoltmann@upsl.edu.pl", role = "aut", comment = c(ORCID = "0000-0001-7053-2684"))
+  )
+Description: Probability density, cumulative distribution, quantile, random generation, moment calculation, and profile maximum likelihood estimation functions for the four-parameter Log-Exponentiated Bimodal Power Laplace (Log-EBPL) distribution on (0, Inf).
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports: stats
+Suggests: ggplot2, patchwork, PriceIndices, Ecdat
+Config/roxygen2/version: 8.1.1

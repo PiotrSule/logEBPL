@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Comparison of exact theoretical and Monte Carlo simulated ($N = 500{,}000$) summary characteristics for the ratio $I = X_2 / X_1$ of independent $\mathrm{Log\text{-}EBPL}(\boldsymbol{\theta}_j)$ variables ($j = 1, 2$).}
+\label{tab:sim_ratio}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+\textbf{Configuration} & \textbf{Method} & \textbf{Mean ($\mu_I$)} & \textbf{Variance} & \textbf{Skewness ($\gamma_{1,I}$)} & \textbf{Kurtosis ($\beta_{2,I}$)} \\
+\midrule
+\textbf{Ratio I: Equal-scale log-Laplace} & Theoretical (Theorem~\ref{thm:log_ebpl_ratio_chars}) & $1.2244$ & $0.0634$ & $1.1461$ & $7.7976$ \\
+\footnotesize{$\boldsymbol{\theta}_1 = (10, 0.10, 1, 1), \; \boldsymbol{\theta}_2 = (12, 0.10, 1, 1)$} & Simulated ($N = 500{,}000$) & $1.2241$ & $0.0631$ & $1.1179$ & $7.3165$ \\
+\midrule
+\textbf{Ratio II: Asymmetric exponential} & Theoretical (Theorem~\ref{thm:log_ebpl_ratios}) & $1.1324$ & $0.0649$ & $0.8825$ & $7.4097$ \\
+\footnotesize{$\boldsymbol{\theta}_1 = (10, 0.10, 1, 1.5), \; \boldsymbol{\theta}_2 = (12, 0.12, 1, 0.8)$} & Simulated ($N = 500{,}000$) & $1.1326$ & $0.0655$ & $0.9050$ & $7.5863$ \\
+\midrule
+\textbf{Ratio III: Bimodal price regimes} & Theoretical (Theorem~\ref{thm:log_ebpl_ratios}) & $1.0500$ & $0.1514$ & $0.9126$ & $3.6724$ \\
+\footnotesize{$\boldsymbol{\theta}_1 = (10, 0.25, 2.0, 1.5), \; \boldsymbol{\theta}_2 = (11, 0.28, 2.2, 0.9)$} & Simulated ($N = 500{,}000$) & $1.0501$ & $0.1519$ & $0.9208$ & $3.7021$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Comparison of exact theoretical and Monte Carlo simulated ($N = 500{,}000$) summary characteristics for selected $\mathrm{Log\text{-}EBPL}(m, \sigma, a, b)$ parameter configurations.}
+\label{tab:sim_moments}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+\textbf{Parameter Configuration} & \textbf{Method} & \textbf{Mean ($\mu$)} & \textbf{Variance} & \textbf{Skewness ($\gamma_1$)} & \textbf{Kurtosis ($\beta_2$)} \\
+\midrule
+Case I: $(10, 0.12, 1.0, 1.0)$ & Theoretical (Eq.~\ref{eq:b1_mean_var}) & $10.1461$ & $3.1686$ & $1.4138$ & $11.5168$ \\
+\textit{(Symmetric log-Laplace)} & Simulated ($N = 500{,}000$) & $10.1461$ & $3.1603$ & $1.3619$ & $10.7211$ \\
+\midrule
+Case II: $(10, 0.12, 1.0, 1.8)$ & Theoretical (Eqs.~\ref{eq:a1_mean_var}--\ref{eq:a1_skew_kurt}) & $10.9301$ & $3.0627$ & $2.1924$ & $14.9807$ \\
+\textit{(Asymmetric exponential)} & Simulated ($N = 500{,}000$) & $10.9275$ & $3.0289$ & $2.1638$ & $14.7585$ \\
+\midrule
+Case III: $(10, 0.35, 2.0, 1.8)$ & Theoretical (Eq.~\ref{eq:log_ebpl_moments}) & $12.3940$ & $12.3078$ & $0.2207$ & $2.7798$ \\
+\textit{(Asymmetric bimodal)} & Simulated ($N = 500{,}000$) & $12.3949$ & $12.3270$ & $0.2220$ & $2.7819$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

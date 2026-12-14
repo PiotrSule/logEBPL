@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Numerical convergence of the truncated series representation in Eq.~\eqref{eq:log_ebpl_moments} ($K = J = 60$) compared with adaptive quadrature and Monte Carlo sample moments ($N = 500{,}000$) for $\mathrm{Log\text{-}EBPL}(10, 0.35, 2.0, 1.8)$.}
+\label{tab:sim_series_check}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{crrrr}
+\toprule
+\textbf{Order ($r$)} & \textbf{Truncated Series (Eq.~\ref{eq:log_ebpl_moments})} & \textbf{Numerical Quadrature} & \textbf{Absolute Difference} & \textbf{Simulated ($N = 500{,}000$)} \\
+\midrule
+$1$ & $12.393973$ & $12.393973$ & $1.78 \times 10^{-15}$ & $12.396285$ \\
+$2$ & $165.918394$ & $165.918394$ & $5.68 \times 10^{-14}$ & $165.978419$ \\
+$3$ & $2371.005460$ & $2371.005460$ & $9.09 \times 10^{-13}$ & $2371.976102$ \\
+$4$ & $35833.512036$ & $35833.512036$ & $1.46 \times 10^{-11}$ & $35841.130006$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

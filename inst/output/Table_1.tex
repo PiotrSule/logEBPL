@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Comparison of exact theoretical quantiles (Theorem~\ref{thm:log_ebpl_quantile}) and Monte Carlo simulated quantiles ($N = 500{,}000$) for selected $\mathrm{Log\text{-}EBPL}(m, \sigma, a, b)$ configurations.}
+\label{tab:sim_quantiles}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Parameter Configuration} & \textbf{Method} & $Q(0.05)$ & $Q(0.25)$ & $Q(0.50)$ & $Q(0.75)$ & $Q(0.95)$ \\
+\midrule
+Case I: $(10, 0.12, 1.0, 1.0)$ & Theoretical (Eq.~\ref{eq:log_ebpl_quantile}) & $7.5858$ & $9.2019$ & $10.0000$ & $10.8673$ & $13.1826$ \\
+\textit{(Symmetric log-Laplace)} & Simulated ($N = 500{,}000$) & $7.5809$ & $9.2024$ & $10.0011$ & $10.8686$ & $13.1836$ \\
+\midrule
+Case II: $(10, 0.12, 1.0, 1.8)$ & Theoretical (Eq.~\ref{eq:log_ebpl_quantile}) & $8.9000$ & $9.9080$ & $10.5517$ & $11.5757$ & $14.1268$ \\
+\textit{(Asymmetric exponential)} & Simulated ($N = 500{,}000$) & $8.8968$ & $9.9083$ & $10.5525$ & $11.5772$ & $14.1227$ \\
+\midrule
+Case III: $(10, 0.35, 2.0, 1.8)$ & Theoretical (Eq.~\ref{eq:log_ebpl_quantile}) & $7.0828$ & $9.0744$ & $12.6382$ & $14.7181$ & $18.1099$ \\
+\textit{(Asymmetric bimodal)} & Simulated ($N = 500{,}000$) & $7.0818$ & $9.0787$ & $12.6329$ & $14.7261$ & $18.1232$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
